@@ -1,0 +1,24 @@
+# Файлы сессий
+session.txt
+session_*.txt
+
+# Временные QR-коды
+qr_code.png
+qr_page.html
+current_link.txt
+
+# Папки с кэшем Python
+__pycache__/
+*.pyc
+
+# Логи
+*.log
+*.tmp
+
+# Виртуальное окружение (если будете использовать)
+venv/
+.env
+
+# Файлы IDE
+.vscode/
+.idea/
